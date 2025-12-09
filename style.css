@@ -1,0 +1,162 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap');
+</style>
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+  --font3: "Baloo Da 2", sans-serif;
+}
+body{
+  font-family: var(--font-family);
+}
+/* --==========Navigation CSS start=========---- */
+#nav{
+  padding: none;
+
+}
+#nav ul li a{
+ text-transform: uppercase;
+ font-family: var(--font-family);
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: #353535;
+padding: 18px 20px;
+position: relative;
+}
+#nav ul li a::before{
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 2px;
+  background-color: rgb(5, 95, 95);
+  left: 0;
+  bottom: 0;
+  visibility: hidden;
+  opacity: 0;
+  transition: 0.5s ease-in-out;
+}
+#nav ul li a:hover::before{
+  visibility: visible;
+  opacity: 1;
+  width: 100%;
+}
+ #nav .mobile_menu_btn{
+  color:black!important;
+ }
+#nav .navbar-toggle{
+
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  border: none;
+  outline: none;
+}
+#nav .navbar-toggle :focus{
+  outline: none;
+    box-shadow: none;
+}
+
+/* --==========Navigation CSS  End =========---- */
+/* =============== BANNER START ====================*/
+#banner .content h4 {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  color: #353535;
+  line-height: 0;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+#banner .content h4 span {
+  color: #ffd233;
+}
+#banner .content h1 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 64px;
+  color: #353535;
+  margin-top: 20px;
+}
+#banner .content p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  color: #353535;
+  padding: 20px 0 30px 0;
+  margin-bottom: 0;
+}
+#banner .contenter  .btns a:first-child,
+#banner .content .btns a:last-child {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  color: #fff;
+  background-color: #ffcc00;
+  padding: 16px 35px;
+  display: inline-flex;
+  text-decoration: none;
+  align-items: center;
+  line-height: 0;
+  gap: 10px;
+  border-radius: 5px;
+}
+#banner .contenter .btns a:first-child:hover {
+  background-color: transparent;
+  outline: 1px solid #ffcc00;
+  color: #ffcc00;
+  transition: 0.3s ease-in-out;
+}
+#banner .content .btns a:last-child {
+  background-color: transparent;
+  outline: 1px solid #000;
+  color: #000;
+  margin-left: 30px;
+}
+#banner .content .btns a:last-child:hover {
+  background-color: #ffcc00;
+  outline: none;
+  color: #fff;
+  transition: 0.3s ease-in-out;
+}
+#banner .images img:last-child {
+  display: none;
+}
+#banner .social_icons p {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: #353535;
+}
+#banner .social_icons {
+  display: flex;
+  align-items: center;
+}
+#banner ul {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+#banner ul li a {
+  background-color: #F4F3F3;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #000;
+}
+#banner ul li a:hover{
+  transform: rotate(360deg);
+  transition: 0.4s;
+}
+
+/* =============== BANNER END ======================*/
